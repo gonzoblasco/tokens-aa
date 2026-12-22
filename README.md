@@ -4,6 +4,8 @@ Ponés tu color de marca y recibís tokens para modo claro y oscuro, con contras
 WCAG 2.2 AA en los pares que exporta y el motivo de cada ajuste. Todo se calcula en
 el navegador.
 
+**Probalo:** https://tokens-aa.vercel.app
+
 ## Cómo correrlo
 
 Necesita Node 22.
@@ -38,3 +40,7 @@ No usa variables de entorno.
 - Los grises y fondos son fijos.
 - Los cortes de "cuánto se pierde" (5 y 12 puntos de luminosidad) son criterio propio, no de WCAG.
 - Sin probar con lector de pantalla.
+
+## Licencia
+
+[MIT](LICENSE).
